@@ -1,7 +1,7 @@
 # JustiSOFT
 
 Sistema de gestão jurídica do escritório Rodrigo Niehues Chagas, versão em Python (PySide6), com banco Firebird.
-Processos, agenda e prazos, peças, financeiro, funis de demandas e relatórios.
+Processos, agenda e prazos, financeiro, funis de demandas e relatórios.
 
 Este repositório publica os **instaladores** e é o canal de **atualização** do programa. O código-fonte é privado.
 
@@ -11,22 +11,22 @@ Este repositório publica os **instaladores** e é o canal de **atualização** 
 
 | Sistema | Arquivo | Requisitos |
 |---|---|---|
-| Windows | [JustiSOFT-Instalador-0.9.1.exe](https://github.com/nihause/justisoft-instalador/releases/download/v0.9.1/JustiSOFT-Instalador-0.9.1.exe) | Windows 10 ou 11, 64 bits. Não pede senha de administrador |
-| Linux | [justisoft_0.9.1_amd64.deb](https://github.com/nihause/justisoft-instalador/releases/download/v0.9.1/justisoft_0.9.1_amd64.deb) | Ubuntu 24.04 ou mais novo, 64 bits |
+| Windows | [JustiSOFT-Instalador-0.9.5.exe](https://github.com/nihause/justisoft-instalador/releases/download/v0.9.5/JustiSOFT-Instalador-0.9.5.exe) | Windows 10 ou 11, 64 bits. Não pede senha de administrador |
+| Linux | [justisoft_0.9.5_amd64.deb](https://github.com/nihause/justisoft-instalador/releases/download/v0.9.5/justisoft_0.9.5_amd64.deb) | Ubuntu 24.04 ou mais novo, 64 bits |
 
 Também disponível no site da RODSOFT, na página de Downloads, com o mesmo arquivo e o mesmo SHA-256.
 
-SHA-256 da versão 0.9.1:
+SHA-256 da versão 0.9.5:
 
 ```
-effe2ba705c125e4ff47da945c302677a4eb9448abfa9a11c6d7b2ece1c845ca  JustiSOFT-Instalador-0.9.1.exe
-c3cbf7a7eb442ec2b8984e0023ddf9d458b6db007d708a011147fa0e8e22af7c  justisoft_0.9.1_amd64.deb
+458651db7d1389f5433f5aec37469792cebd263b74574d07c24bd553b8b27686  JustiSOFT-Instalador-0.9.5.exe
+f3b36e65b64d4d1569763d27e5687cd75d9ccbae8ab48e03e40bad7a5e5e05b1  justisoft_0.9.5_amd64.deb
 ```
 
 Conferir no Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\JustiSOFT-Instalador-0.9.1.exe -Algorithm SHA256
+Get-FileHash .\JustiSOFT-Instalador-0.9.5.exe -Algorithm SHA256
 ```
 
 Baixar sempre a versão mais nova pelo terminal (PowerShell com o GitHub CLI):
@@ -40,14 +40,14 @@ gh release download --repo nihause/justisoft-instalador --pattern "*.exe"
 **Windows**
 
 1. Abra o instalador e siga avançar, avançar, concluir. Se o Windows avisar que o editor é desconhecido, clique em `Mais informações` e em `Executar assim mesmo`.
-2. Abra o JustiSOFT. Em `Banco de dados Firebird`, informe o servidor, o caminho do banco no servidor, o usuário e a senha do banco, e a pasta dos arquivos. Clique em `Testar conexão`.
+2. Abra o JustiSOFT e clique em `Configurar`. Informe o caminho do banco (por exemplo `SERVIDOR/3050:C:\Dados\BANCO.FDB`), o usuário e a senha do banco, e a pasta dos arquivos. Clique em `Testar conexão` e depois em `Conectar e salvar`.
 3. Deixe `Permitir gravar neste banco` desmarcado enquanto estiver apenas conferindo.
 4. Para gerar documentos em Word e PDF, instale o LibreOffice.
 
 **Linux**
 
 ```bash
-sudo apt install ./justisoft_0.9.1_amd64.deb
+sudo apt install ./justisoft_0.9.5_amd64.deb
 ```
 
 Para reconhecer texto de imagens: `sudo apt install tesseract-ocr tesseract-ocr-por`.
